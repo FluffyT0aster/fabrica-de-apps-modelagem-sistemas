@@ -1,0 +1,28 @@
+# 02 | Requisitos e regras de negócio
+
+RF descreve o que o sistema faz. RNF indica uma qualidade ou restrição. RN é uma regra que o domínio exige. Use IDs estáveis em toda a documentação.
+
+## Requisitos funcionais
+
+| ID | O sistema deve... | Ator | Critério de aceitação |
+|---|---|---|---|
+| RF01 | [ação] | [ator] | [resultado esperado] |
+| RF02 | [ação] | [ator] | [resultado esperado] |
+| RF03 | [ação] | [ator] | [resultado esperado] |
+| RF04 | [ação] | [ator] | [resultado esperado] |
+
+## Requisitos não funcionais
+
+| ID | Qualidade / restrição | Como verificar (protótipo ou produção) |
+|---|---|---|
+| RNF01 | [ex.: adaptar a tela a 360 px] | [critério observável] |
+| RNF02 | [ex.: exigir HTTPS em produção] | [verificação futura] |
+
+## Regras de negócio
+
+| ID | Regra | Exemplo de violação / resultado esperado |
+|---|---|---|
+| RN01 | [condição ou permissão] | [o que deve ser bloqueado?] |
+| RN02 | [condição ou permissão] | [o que deve ser bloqueado?] |
+
+Próximo: [03 - Casos de uso](03-casos-de-uso.md).

@@ -1,0 +1,32 @@
+# 04 | Modelagem estrutural - Classes
+
+Substitua as classes, tipos, atributos e multiplicidades pelo modelo do seu domínio. Não mantenha entidades que não possuem função no sistema.
+
+```mermaid
+classDiagram
+    class ClasseA {
+        +int id
+        +String nome
+    }
+    class ClasseB {
+        +int id
+        +String descricao
+        +String status
+    }
+    class ClasseC {
+        +int id
+        +String nome
+    }
+    ClasseA "1" -- "0..*" ClasseB : registra
+    ClasseC "1" -- "0..*" ClasseB : classifica
+```
+
+| Classe | Responsabilidade | RF atendidos |
+|---|---|---|
+| [ClasseA] | [preencher] | [RFxx] |
+| [ClasseB] | [preencher] | [RFxx] |
+| [ClasseC] | [preencher] | [RFxx] |
+
+**Explique as multiplicidades:** [ex.: um usuário pode registrar vários registros; cada registro pertence a um usuário].
+
+Próximo: [05 - Arquitetura](05-arquitetura.md).
