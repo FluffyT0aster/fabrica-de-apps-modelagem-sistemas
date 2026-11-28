@@ -22,7 +22,7 @@ RF descreve o que o sistema faz. RNF indica uma qualidade ou restrição. RN é 
 
 | ID | Regra | Exemplo de violação / resultado esperado |
 |---|---|---|
-| RN01 | [condição ou permissão] | [o que deve ser bloqueado?] |
+| RN01 | Apenas o instrutor pode mudar ou marcar atividade como concluída | Bloquear acesso se usuario for um aluno |
 | RN02 | [condição ou permissão] | [o que deve ser bloqueado?] |
 
 Próximo: [03 - Casos de uso](03-casos-de-uso.md).
