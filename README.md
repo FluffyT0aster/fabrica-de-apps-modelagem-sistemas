@@ -8,7 +8,6 @@ Neste laboratório, você e sua equipe atuarão como analistas de sistemas. Prim
 
 ## Comece aqui
 
-- [Roteiro da demonstração do docente](docente/01-roteiro-demonstracao.md)
 - [Desafio dos grupos](docente/02-desafio.md)
 - [Guia de publicação, fork e entrega](docente/03-github-e-canva.md)
 - [Exemplo TechHelp](exemplos/techhelp/01-contexto.md)
