@@ -19,8 +19,8 @@ classDiagram
         +int id
         +String nome
     }
-    ClasseA "1" -- "0..*" ClasseB : registra
-    ClasseC "1" -- "0..*" ClasseB : classifica
+    Aluno "1" -- "0..*" Atividade : registra
+    ClasseC "1" -- "0..*" Atividade : classifica
 ```
 
 | Classe | Responsabilidade | RF atendidos |
