@@ -6,9 +6,9 @@ RF descreve o que o sistema faz. RNF indica uma qualidade ou restrição. RN é 
 
 | ID | O sistema deve... | Ator | Critério de aceitação |
 |---|---|---|---|
-| RF01 | [ação] | [ator] | [resultado esperado] |
-| RF02 | [ação] | [ator] | [resultado esperado] |
-| RF03 | [ação] | [ator] | [resultado esperado] |
+| RF01 | Mudar atividades | Instrutor | Alterar atividade sendo feita no momento |
+| RF02 | Checar atividades | Ambos | Observar atividades sendo feitas no momento |
+| RF03 | Marcar atividade como concluída | Instrutor | [resultado esperado] |
 | RF04 | [ação] | [ator] | [resultado esperado] |
 
 ## Requisitos não funcionais
