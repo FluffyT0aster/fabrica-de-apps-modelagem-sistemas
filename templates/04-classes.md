@@ -27,8 +27,8 @@ classDiagram
 
 | Classe | Responsabilidade | RF atendidos |
 |---|---|---|
-| [ClasseA] | [preencher] | [RFxx] |
-| [ClasseB] | [preencher] | [RFxx] |
+| Aluno | Escolher atividades | [RFxx] |
+| Atividade | Registrar aluno, tempo e status do exercisio | RF02, RF01 |
 | [ClasseC] | [preencher] | [RFxx] |
 
 **Explique as multiplicidades:** [ex.: um usuário pode registrar vários registros; cada registro pertence a um usuário].
