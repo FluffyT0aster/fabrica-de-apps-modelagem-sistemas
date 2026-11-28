@@ -4,12 +4,14 @@ Substitua as classes, tipos, atributos e multiplicidades pelo modelo do seu dom√
 
 ```mermaid
 classDiagram
-    class ClasseA {
+    class Aluno {
         +int id
         +String nome
+        +String perfil
     }
-    class ClasseB {
+    class Atividade {
         +int id
+        +String nome
         +String descricao
         +String status
     }
