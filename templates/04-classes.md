@@ -9,21 +9,20 @@ classDiagram
         +String nome
         +String perfil
     }
-    class ClasseB {
-        +int id
-        +String nome
-        +String descricao
-        +String status
-    }
     class Atividade {
         +int id
         +String nome
         +String descricao
-        +DateTime dataAbertura
-        +DateTime dataFechamento
+        +String status
+        +DateTime tempo
     }
-    Aluno "1" -- "0..*" ClasseB : registra
-    Atividade "1" -- "0..*" ClasseB : classifica
+    class Instrutor {
+        +int id
+        +String nome
+        +String perfil
+    }
+    Aluno "1" -- "0..*" Atividade : registra
+    Instrutor "1" -- "0..*" Atividade : classifica
 ```
 
 | Classe | Responsabilidade | RF atendidos |
